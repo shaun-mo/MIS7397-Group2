@@ -6,7 +6,7 @@ A loan reviewer needs to trace an applicant’s stated income and checking balan
 
 ## Review the prototype
 
-Read the [six-section implementation report](Implementation_Report.md) for the business problem, case outcomes, and limitations. The Canvas copy still needs screenshots of the working prototype and a comparison of human effort.
+Read the [six-section implementation report](Implementation_Report.md) for the business problem, case outcomes, and limitations. The report records the original pilot. The next tests below concern the focused workflow.
 
 | Start here | What to look for |
 |---|---|
@@ -21,8 +21,8 @@ The pilot covered nine fictional applications and used a broader set of document
 
 Against the Milestone 2 reference, **55 of 57 readable values matched**. C06 and C07 had no ending-balance row. The original workbook calculated all six supported monthly incomes correctly, but it also calculated income in all three cases that required a hold. Four of eight expected flag instances matched. These are retrospective results from the original pilot. The revised workbook preserves those inputs, and its current checks can differ from the recorded pilot results.
 
-## Before the Canvas report is submitted
+## Follow-up tests for the final demonstration
 
-- [ ] Use the published C04 bundle and C08 scan to demonstrate the missing statement and the obscured gross pay. Save actual output and show how the reviewer handles the result.
-- [ ] In the Canvas report, include screenshots of Gemini returning fields and Excel showing a real correction or unresolved field. Caption each with the input, output, and finding. Include a straightforward and a challenging case in the results.
-- [ ] Compare the human work of manual extraction with verifying an AI extraction on the same case and seven fields. Record what was observed and identify any measured time separately from model waiting.
+- Run C04 with its published pay stub and C08 with its scan and bank statement. Capture the original responses and record a real reviewer decision or unresolved hold in a separate workbook copy.
+- Compare manual extraction and AI-assisted verification on the same case, seven fields and checks. Record active work and model waiting separately.
+- Use all nine published bundles before reporting a performance score for the focused workflow. Keep new results separate from the historical pilot.

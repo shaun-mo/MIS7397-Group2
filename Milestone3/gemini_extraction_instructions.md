@@ -21,7 +21,7 @@ bank_statement
 Return a tab-separated table with this column order:
 case_id, document, field, value, status, source_file, page, printed_label, notes
 
-For each supplied document, return one row for every selected field, including fields you cannot read. Copy the exact uploaded filename, the page number starting at 1, and the printed label or location of each field. Identify the current-period column for gross pay and the end of the period for the statement date. Preserve names and printed frequency wording. Express dates as YYYY-MM-DD and currency as a signed decimal number with two places, without a currency symbol or thousands separators.
+For each supplied document, return one row for every selected field, including fields you cannot read. Copy the exact uploaded filename, the page number starting at 1, and the printed label or location of each field. Identify the current-period column for gross pay and the end of the period for the statement date. For pay_date, use the printed Pay Date or Check Date. Period Ending describes the work period. If neither payment date label nor an equivalent is present, leave the payment date unverified. Preserve names and printed frequency wording. Express dates as YYYY-MM-DD and currency as a signed decimal number with two places, without a currency symbol or thousands separators.
 
 Assign one status per field:
 OK              The field is printed and clearly legible. Enter its value.
