@@ -21,45 +21,16 @@ All three members have write access to this repository.
 
 ## Business problem
 
-Loan underwriters spend a large share of every file manually re-keying figures from applicant financial documents (pay stubs, bank statements, W-2s and tax forms) into the loan origination system, then cross-checking those figures against what the applicant stated on the application. The work is repetitive, error-prone, and a direct driver of underwriting cycle time. It happens on every file, every day.
+A loan processor checks stated income and checking balances against supporting documents. Our prototype uses Gemini to extract four pay-stub fields and three bank-statement fields. A person transfers the results into Excel, checks the source and resolves uncertain values. The underwriter makes the lending decision.
 
-We are investigating whether **document-grounded data extraction plus inconsistency detection** can cut document review time from roughly 25 minutes per file to under 10, without letting the rework/error rate rise above its current level. The underwriter keeps the credit decision. AI would only surface extracted figures and flags for human confirmation.
+The historical pilot covered nine fictional applications and 26 documents. It matched 55 of 57 readable fields and four of eight expected flags. It calculated all six supported monthly incomes correctly and also produced a number in all three cases that required a hold. The focused workflow uses 17 published PDFs across the same nine applications. Its performance and any time savings still require measurement.
 
-**Recommendation: INVESTIGATE.** Full reasoning, baseline figures, evidence path, non-AI alternative, and risk controls are in the `/docs` evidence package below.
+## Review the project
 
-> All baseline numbers are hypothetical planning estimates for a fictional scenario. Any prototype will use synthetic or public documents only. No real applicant data.
-
----
-
-## Repository organization
-
-**Milestone 3:** The [document-reading prototype and review workbook](Milestone3/README.md) includes the focused extraction instructions, existing pilot results, implementation report, and reproduction steps. Review the short pre-Canvas checklist there before the November 22 submission.
-
-**Milestone 2:** The [prototype-ready evidence package](Milestone2/README.md) contains synthetic applications and source documents, expected outputs, verification rules, a testing plan, and the initial prototype scope for the November 5 milestone.
-
-```
-introduction-to-ai-team-2/
-│
-├── README.md                     ← this overview
-├── Course-Reference.md           ← syllabus summary: schedule, grading, policies
-│
-├── docs/                         ← Milestone 1 evidence package
-│   ├── 01_problem_stakeholder.md
-│   ├── 02_current_workflow.md
-│   ├── 03_baseline_kpi.md
-│   ├── 04_ai_fit.md
-│   ├── 05_evidence_data_path.md
-│   ├── 06_non_ai_alternative.md
-│   ├── 07_risk_control.md
-│   ├── 08_recommendation.md
-│   └── 09_executive_summary.pptx
-│
-└── Class Notes/                  ← one folder per week: lecture PDF + markdown outline
-    ├── Wk 1 - Aug 27 26/
-    ├── Wk 2 - Sep 3 26/
-    ├── Wk 3 - Sep 10 26/
-    └── Wk 4 - Sep 17 26/
-```
+1. [Prototype and workbook](Milestone3/README.md) — inspect the demonstration, cases and limitations.
+2. [Runbook](Milestone3/RUNBOOK.md) — reproduce the focused workflow with the [case PDFs](Milestone2/sample_inputs/documents/) and a fresh workbook copy.
+3. [Pilot results](Milestone3/results/pilot_summary.md) — compare the original outputs with the [Milestone 2 reference package](Milestone2/README.md).
+4. [Original business proposal](docs/08_recommendation.md) — the 25-minute baseline and under-10-minute target were planning assumptions. The pilot did not measure review time.
 
 ### Milestone 1 evidence package — `/docs`
 
@@ -97,7 +68,7 @@ Milestone 1 is an approval package with three parts:
 3. **Canvas proof, one per person** — each of the three team members individually submits their own screenshot showing they are logged in with access to this repository, plus this repo's URL:
 
    ```
-   https://github.com/shaun-mo/introduction-to-ai-team-2
+   https://github.com/shaun-mo/MIS7397-Group2
    ```
 
    Three students, three screenshots, same URL.
@@ -108,7 +79,7 @@ Milestone 1 is an approval package with three parts:
 
 ```bash
 # One-time: get a copy on your machine
-git clone https://github.com/shaun-mo/introduction-to-ai-team-2.git
+git clone https://github.com/shaun-mo/MIS7397-Group2.git
 
 # Every time you start work: get the latest changes
 git pull

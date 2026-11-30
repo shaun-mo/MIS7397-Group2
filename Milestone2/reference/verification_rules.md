@@ -1,6 +1,6 @@
 # Verification rules
 
-These are **fictional class-scenario rules**, not industry, regulatory, tax, or lending guidance. Give this generic document to the prototype with one application row and its supplied pay-stub/bank-statement PDFs. Do not provide evaluator answers.
+These are **fictional class-scenario rules**, not industry, regulatory, tax, or lending guidance. For the focused workflow, give Gemini only the case PDFs and extraction instructions. Excel uses the matching application row and the generic verification rules for comparison. Reserve expected results for scoring afterward.
 
 ## Seven selected extraction fields
 
@@ -9,7 +9,7 @@ These are **fictional class-scenario rules**, not industry, regulatory, tax, or 
 | Pay stub | `employee_name`, `pay_date`, `pay_frequency`, `gross_pay_current_period` |
 | Bank statement | `account_holder`, `statement_period_end`, `ending_balance` |
 
-Every selected field needs its source filename, page, and printed label/region for human checking. Gross pay is the current-period amount, not net, YTD, or prior-year wages. The bank amount is the statement's ending balance. Other visible fields are outside the scored extraction scope.
+Every selected field needs its source filename, page, and printed label/region for human checking. Gross pay is the current-period amount, not net, YTD, or prior-year wages. For pay_date, use the printed Pay Date or Check Date. Period Ending describes the work period. If neither payment date label nor an equivalent is present, leave the payment date unverified. The bank amount is the statement's ending balance. Other visible fields are outside the scored extraction scope.
 
 Use numbers for USD amounts, ISO `YYYY-MM-DD` dates, and `monthly`, `biweekly`, or `semimonthly` for a printed frequency. A missing whole required document has status `NOT_SUBMITTED` and no fabricated fields. A required field not stated in a submitted document has value `null` and status `NOT_STATED`. A smudged/unreliable field has trusted value `null` and status `REVIEW_REQUIRED`. Usable fields have status `READABLE`; that is not human approval for decision use.
 

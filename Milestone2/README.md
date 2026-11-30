@@ -21,7 +21,7 @@ This package prepares a focused Milestone 3 demonstration: **two document types,
 
 ## Use and evaluation separation
 
-For each run, give the prototype **only the matching application row, that case's supplied PDFs, and the generic verification rules**. Exclude this README's case descriptions, `expected_results/`, and the testing plan: they contain answers. Private generation material must also stay outside its context.
+For the focused workflow, give Gemini only the case PDFs and extraction instructions. Excel uses the matching application row and the generic verification rules for comparison. Reserve expected results for scoring afterward. Exclude this README's case descriptions, `expected_results/`, and the testing plan: they contain answers. Private generation material must also stay outside its context.
 
 The review sheet will show each selected value with its source filename/page/label and allow a human to accept or correct it. Unsupported fields and dependent comparisons remain unverified. A mathematical match means consistency under the class rules, not acceptable evidence, account ownership, decision readiness, or loan eligibility. All figures need human confirmation before decision use.
 

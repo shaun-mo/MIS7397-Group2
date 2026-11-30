@@ -5,7 +5,7 @@
 In Milestone 3, run all nine cases through the focused pay-stub/bank-statement workflow. This milestone establishes inputs and references; **no prototype has been run and no performance result is claimed**.
 
 1. Record the input/reference version, prompt/configuration, tool/model, and run date.
-2. Supply only the matching application row, that case's available PDFs, and generic verification rules. Exclude this plan, README case descriptions, expected results, and private generation material from the prototype context.
+2. For the focused workflow, give Gemini only the case PDFs and extraction instructions. Excel uses the matching application row and the generic verification rules for comparison. Reserve expected results for scoring afterward. Exclude this plan, README case descriptions, expected results, and private generation material from the prototype context.
 3. Save the review sheet. Compare selected fields/statuses/source locations against `expected_extractions.json`, and complete flag instances against `expected_flags.csv`.
 4. Log expected versus actual output, case/document/field or flag, correctness, severity, reviewer, and explanation. Count missing outputs as failures. Check that a reviewer can accept/correct each extracted figure before use.
 5. Have a teammate resolve disputed references against the source. Separate answer-key corrections from model errors and identify rerun versions.

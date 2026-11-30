@@ -14,6 +14,15 @@ Use the [workbook](LoanReview_Workbook.xlsx) and Excel to inspect the existing p
 2. Keep the original response for comparison. Copy its **data rows** into the next empty row of `AI_Raw`, columns A–I. This transfer is manual. Check the case ID, column alignment, dates, and source filename against the response.
 3. With both PDFs present, expect four pay-stub rows and three bank-statement rows. A missing document has one `(document)` row in its place. If a row is absent from the response, record the omission. If it was lost during transfer, correct the paste from the original response. Keep reruns distinguishable.
 
+For scoring, compare the extraction status with its Milestone 2 reference equivalent. Keep the original status in the workbook.
+
+| Extraction status | Reference status |
+|---|---|
+| OK | READABLE |
+| NOT_PRESENT | NOT_STATED |
+| LOW_CONFIDENCE or UNREADABLE | REVIEW_REQUIRED |
+| NOT_PROVIDED (whole document) | NOT_SUBMITTED |
+
 ## 3. Check a value against its source
 
 Open `Review`. For each selected field, open the named PDF at the listed page and locate the printed label. Compare the value and its legibility. Leave `AI_Raw` as originally transferred.
