@@ -27,6 +27,8 @@ The historical pilot covered nine fictional applications and 26 documents. It ma
 
 ## Review the project
 
+The [final executive report (PDF)](Final/Final%20Executive%20Report.pdf) presents the results, governance controls and recommendation for a supervised pilot. The [presentation slides](Final/Final%20Executive%20Presentation.pptx) and [editable report](Final/Final%20Executive%20Report.docx) accompany it.
+
 1. [Prototype and workbook](Milestone3/README.md) — inspect the demonstration, cases and limitations.
 2. [Runbook](Milestone3/RUNBOOK.md) — reproduce the focused workflow with the [case PDFs](Milestone2/sample_inputs/documents/) and a fresh workbook copy.
 3. [Pilot results](Milestone3/results/pilot_summary.md) — compare the original outputs with the [Milestone 2 reference package](Milestone2/README.md).
